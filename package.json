@@ -1,0 +1,32 @@
+{
+  "name": "whatbuilt",
+  "version": "1.0.0",
+  "description": "Find out what any mobile app was built with: Flutter, React Native, Compose, Unity and more. Scan an APK, an IPA, or every app on your phone.",
+  "bin": {
+    "whatbuilt": "bin/whatbuilt.js"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": [
+    "flutter",
+    "react-native",
+    "android",
+    "ios",
+    "apk",
+    "ipa",
+    "framework-detection",
+    "adb"
+  ],
+  "author": "Tahe Ben Said",
+  "license": "MIT",
+  "homepage": "https://github.com/TaheBenSaid/whatbuilt#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TaheBenSaid/whatbuilt.git"
+  }
+}
